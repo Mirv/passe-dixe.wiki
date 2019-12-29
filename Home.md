@@ -15,5 +15,4 @@ Evolution
 ### Stage 3 - Design design fork
 *  Turn based dice game don't need individual players so a scoreboard class is fastest way to develop
 *  Non-turn based games or games with buttons to leave game before your turn need a way to identify which player is leaving thus a player ID paired to the score and a player class or object
-
-
+*  Likely best to have a scoreboard holding an array of players which are player objects with id & score
